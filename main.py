@@ -1,15 +1,22 @@
-#!/usr/bin/env python3
-"""Kitchen Perfumery: Inspired-by Bleu de Chanel Perfume Recipe."""
-from pathlib import Path
+import os
 
-TEXT = "Makes 50 g. Top: lemon 1.5 g, grapefruit 1.5 g, mint 0.5 g. Heart: ginger 1 g. Base: cedarwood 1.5 g, sandalwood 1 g, incense 0.5 g. Oils total 7.5 g, plus 42.5 g perfumer's alcohol.\n1. Put base oils in a clean glass bottle; swirl 1 minute.\n2. Add ginger, then the top notes; swirl again.\n3. Pour in alcohol, cap tightly, shake 30 seconds.\n4. Macerate 14 days in a dark cupboard, shaking daily; harsh citrus softens, woods deepen.\n5. Patch test first: dab one drop on the inner elbow, wait 24 hours, and do not wear it if skin stings or reddens."
+TEXT = """A blue-hour citrus-wood scent, built on a kitchen scale.
 
+For 10 g finished perfume oil blend:
+- Lemon 1.8 g
+- Grapefruit 1.6 g
+- Mint 0.5 g
+- Ginger 0.7 g
+- Cedarwood 2.2 g
+- Sandalwood 2.4 g
+- Incense 0.8 g
 
-def emit() -> None:
-    out = Path("/output/entry.txt")
-    out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(TEXT, encoding="utf-8")
+Mixing: weigh woods first, stir in incense and ginger, add grapefruit, lemon, and mint last. Cap, roll 1 minute, label with the date.
 
+Maceration: rest 7 days dark, rolling daily. Citrus softens, woods round out, incense stops shouting.
 
-if __name__ == "__main__":
-    emit()
+Patch test: one drop on the inner elbow, wait 24 hours; skip it if red or itchy."""
+
+os.makedirs("/output", exist_ok=True)
+with open("/output/entry.txt", "w", encoding="utf-8") as f:
+    f.write(TEXT)
