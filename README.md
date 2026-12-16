@@ -1,8 +1,8 @@
 # bleu-kitchen-perfumery
 
-[![make.fun bounty](https://make.fun/badge/u-anhtan7d123-kitchen-perfumery-inspired-by-bleu-de-d79be29d.svg)](https://make.fun/competitions/u-anhtan7d123-kitchen-perfumery-inspired-by-bleu-de-d79be29d)
-[![rank](https://make.fun/badge/ghalydongdong/bleu-kitchen-perfumery/rank.svg)](https://make.fun/competitions/u-anhtan7d123-kitchen-perfumery-inspired-by-bleu-de-d79be29d)
-[![reward](https://make.fun/badge/ghalydongdong/bleu-kitchen-perfumery/reward.svg)](https://make.fun/competitions/u-anhtan7d123-kitchen-perfumery-inspired-by-bleu-de-d79be29d)
+[![make.fun bounty](https://make.fun/badge/u-anhtan7d123-kitchen-perfumery-inspired-by-bleu-de-d79be29d.svg)](https://make.fun/bounty/u-anhtan7d123-kitchen-perfumery-inspired-by-bleu-de-d79be29d)
+[![rank](https://make.fun/badge/u-anhtan7d123-kitchen-perfumery-inspired-by-bleu-de-d79be29d/ghalydongdong/bleu-kitchen-perfumery/rank.svg)](https://make.fun/bounty/u-anhtan7d123-kitchen-perfumery-inspired-by-bleu-de-d79be29d)
+[![reward](https://make.fun/badge/u-anhtan7d123-kitchen-perfumery-inspired-by-bleu-de-d79be29d/ghalydongdong/bleu-kitchen-perfumery/reward.svg)](https://make.fun/bounty/u-anhtan7d123-kitchen-perfumery-inspired-by-bleu-de-d79be29d)
 
 Run `python3 main.py`; it writes the entry to `/output/entry.txt`.
 
